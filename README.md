@@ -2,6 +2,8 @@
 
 Keep your Windows PC awake while a download, backup or render finishes.
 
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NicuFinovo/Awake-Session/releases/download/v1.5.3-preview.1/AwakeSession.exe)
+
 ![Awake Session showing memory, battery, storage and GPU load with sample readings](preview.png)
 
 ## Get started
