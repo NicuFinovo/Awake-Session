@@ -17,3 +17,11 @@ Open **AwakeSession.exe**, choose **Start session** and review the lid settings.
 System readings stay on your PC. Available sensors vary by device.
 
 Keep vents clear. Forced sleep, hibernation and shutdown can interrupt work.
+
+## Microsoft Store & IARC
+
+- **Microsoft Store:** submission processed; the app is available through the Store. Store visibility may take up to two hours after processing.
+- **IARC rating:** live rating issued for the Microsoft Store.
+- **Global Rating ID:** `39e2bb19-61df-8282-81e0-3fe2671ca862`
+
+The IARC rating applies to participating digital storefronts and is not a security certification.
